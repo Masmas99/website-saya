@@ -1,0 +1,119 @@
+body {
+    background-color: white;
+}
+
+.col-4 {
+    align-self: flex-start;
+}
+
+.col-8 img {
+    max-width: auto;
+    height: auto;
+    margin-bottom: 5px;
+}
+.conten {
+    margin-top: 110px;
+    margin-bottom: 20px;
+}
+
+.teks-one{
+    margin-bottom: 20px;
+    text-align: center;
+}
+.judul{
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.daftar-film {
+    margin-top: 10px;
+}
+
+.judul-kecil {
+    font-weight: small;
+    text-align: center;
+    color: red;
+}
+
+.judul-kecil-two {
+    font-weight: small;
+    text-align: center;
+    color: black;
+}
+
+a{
+    color: black;
+}
+li{
+    margin-top: 10px;
+
+}
+
+.brita {
+    margin-bottom: 20px;
+    margin-bottom: 20px;
+    font-weight: large;
+    
+
+}
+
+.foto-film {
+    margin-left: 260px;
+    margin-top: 30px;
+    width: 350px;
+}
+
+.brita-bawah {
+    text-align: center;
+    font-size: small;
+    margin-bottom: 30px;
+    color: gray;
+}
+.nama-film {
+    margin-top: 20px;
+}
+
+.judul-kecil-three {
+    font-weight: small;
+    color: black;
+}
+
+.footer {
+    padding: 10px;
+    margin-top: 20px;
+    background-color: rgba(211, 211, 211, 0.23);
+
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+/* tombol ke atas */
+#toTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    z-index: 999;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+.navbar.shadow {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
